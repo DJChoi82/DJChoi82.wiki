@@ -9,3 +9,7 @@ Github can be used to build, ship, and maintain software. Offers free and paid p
 Visual studio code is a source code editor. It supports many extensions. It is available for windows, macos, and linux.
 
 Both of these topics are important as it will be used as a cybersecurity professional. It can be used to create and store automated scripts. 
+
+Class 3.
+
+Help desk professionals are the face of the IT staff. The help desk is the first line of support for the company. Many other skills are needed to be a help desk professional that not only includes technical skills. Soft skills are also needed as they deal with many users.
