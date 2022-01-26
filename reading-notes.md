@@ -13,3 +13,5 @@ Both of these topics are important as it will be used as a cybersecurity profess
 Class 3.
 
 Help desk professionals are the face of the IT staff. The help desk is the first line of support for the company. Many other skills are needed to be a help desk professional that not only includes technical skills. Soft skills are also needed as they deal with many users.
+
+This topic is important as many IT professionals start their careers as a help desk professional.
