@@ -6,3 +6,5 @@ Class 2.
 Github can be used to build, ship, and maintain software. Offers free and paid products for storing code. 
 
 Visual studio code is a source code editor. It supports many extensions. It is available for windows, macos, and linux.
+
+Both of these topics are important as it will be used as a cybersecurity professional. It can be used to create and store automated scripts. 
