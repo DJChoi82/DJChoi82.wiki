@@ -1,2 +1,8 @@
 Class 1.
 System restore can be used to revert back to a saved point. Restore points can be created in windows manually or can be set to create automatically. This topic is very important as the clients data is sacred and backups and restore points are needed if anything happens. 
+
+Class 2.
+
+Github can be used to build, ship, and maintain software. Offers free and paid products for storing code. 
+
+Visual studio code is a source code editor. It supports many extensions. It is available for windows, macos, and linux.
