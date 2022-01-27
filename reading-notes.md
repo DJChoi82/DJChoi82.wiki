@@ -15,3 +15,11 @@ Class 3.
 Help desk professionals are the face of the IT staff. The help desk is the first line of support for the company. Many other skills are needed to be a help desk professional that not only includes technical skills. Soft skills are also needed as they deal with many users.
 
 This topic is important as many IT professionals start their careers as a help desk professional.
+
+Class 4
+
+A big part of IT is troubleshooting and fixing the problem. Find out about the problem by asking the user a lot of questions. Make a list of why the issue is happening and how to fix. Try to fix and see which one fixes it. If it fixes it, document the who process. 
+
+This is important as knowing how to troubleshoot is a big part of IT.
+
+
