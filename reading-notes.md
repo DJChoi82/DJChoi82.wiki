@@ -22,4 +22,10 @@ A big part of IT is troubleshooting and fixing the problem. Find out about the p
 
 This is important as knowing how to troubleshoot is a big part of IT.
 
+Class 5
+
+SMB is a server message block protocol. It it used for computers to talk to each other and share files and data on a network. SMB 3.0 was introduced with windows 8 and added functionality. It uses port 139 and 455. Ports need to be opened to communicate and there are ways to secure it. 
+
+This is important as we need to know other ways for computers to communicate with each other.
+
 
