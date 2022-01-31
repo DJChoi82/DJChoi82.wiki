@@ -28,4 +28,10 @@ SMB is a server message block protocol. It it used for computers to talk to each
 
 This is important as we need to know other ways for computers to communicate with each other.
 
+Class 6
+
+Windows security center is where you can find virus and protection, device performance and health, firewall, and other settings. This is where you can find protection options for your device. 
+
+This is important as the computers need to be protected from viruses and hackers. 
+
 
