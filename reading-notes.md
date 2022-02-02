@@ -42,3 +42,9 @@ In 2018 over 43% of hacker utilized Powershell. It is harder to detect than malw
 
 Powershell is important as it can make the job of an IT admin much easier.
 
+Class 8
+
+Windows registry stores configuration files for Windows and programs. Hidden features can be enabled and registry hacks can be done to tweak options that aren't normally found in Windows.. Registry was introduced in Windows 3.1 but only used for certain softwares. Now the registry can be used by all programs. Deleting the wrong things in the registry can make Windows unbootable. Registry can be found as regedit.
+
+Registry edits are important as many hidden features can be enabled. A system admin can disable certain users to use a certain program or not let them shutdown the computer.
+
