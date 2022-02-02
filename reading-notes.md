@@ -34,4 +34,11 @@ Windows security center is where you can find virus and protection, device perfo
 
 This is important as the computers need to be protected from viruses and hackers. 
 
+Class 7
+
+PowerShell was created by Microsoft and is a shell interface. It lets system admins to manage computers using the command line. It can automate administrative tasks and configuration management. Power shell is easy to learn but take a lot of practice.
+
+In 2018 over 43% of hacker utilized Powershell. It is harder to detect than malware when they use Powershell.
+
+Powershell is important as it can make the job of an IT admin much easier.
 
