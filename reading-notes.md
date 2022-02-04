@@ -48,3 +48,7 @@ Windows registry stores configuration files for Windows and programs. Hidden fea
 
 Registry edits are important as many hidden features can be enabled. A system admin can disable certain users to use a certain program or not let them shutdown the computer.
 
+Class 9
+A standard operating procedure (SOP) is a procedure that is written for your company on things should be done. It is important as it is the policies of the company. SOPs need to be simple and readable. 
+
+This is important as system admins may need to write many SOPs. 
