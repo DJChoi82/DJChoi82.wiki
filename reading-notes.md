@@ -52,3 +52,9 @@ Class 9
 A standard operating procedure (SOP) is a procedure that is written for your company on things should be done. It is important as it is the policies of the company. SOPs need to be simple and readable. 
 
 This is important as system admins may need to write many SOPs. 
+
+Class 10
+
+Veeam can make backups of whole disk images and just backups of files. It can even do backups of virtual machine/drives. 
+
+This is important as making images and doing backups is very important for a company. Having backups/images can save the company money if something were to happen to the data. 
