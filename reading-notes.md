@@ -58,3 +58,11 @@ Class 10
 Veeam can make backups of whole disk images and just backups of files. It can even do backups of virtual machine/drives. 
 
 This is important as making images and doing backups is very important for a company. Having backups/images can save the company money if something were to happen to the data. 
+
+Class 11
+
+SSD failures are hard to detect. They will operate and simply stop functioning. Common indicators are bad blocks, crashing, and read only mode. Data recovery from SSDs are complicated. 
+
+Darik's boot and nuke is a program used to erase all files on a hard drive. DBAN can only be used with a keyboard. DBAN has several different data sanitization methods to erase files. 
+
+This is important as we need to learn more about SSD's and how they fail. We also need to learn how to completely erase a hard drive. 
