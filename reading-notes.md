@@ -66,3 +66,6 @@ SSD failures are hard to detect. They will operate and simply stop functioning. 
 Darik's boot and nuke is a program used to erase all files on a hard drive. DBAN can only be used with a keyboard. DBAN has several different data sanitization methods to erase files. 
 
 This is important as we need to learn more about SSD's and how they fail. We also need to learn how to completely erase a hard drive. 
+
+Class 12
+pfSense can turn and old computer into a router and firewall. It is easy to install and maintain and offers a web based user interface. It includes many features that are only found on expensive commercial routers. A old computer with at least two network cards can used with pfSense.
