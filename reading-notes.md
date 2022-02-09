@@ -68,4 +68,9 @@ Darik's boot and nuke is a program used to erase all files on a hard drive. DBAN
 This is important as we need to learn more about SSD's and how they fail. We also need to learn how to completely erase a hard drive. 
 
 Class 12
+
 pfSense can turn and old computer into a router and firewall. It is easy to install and maintain and offers a web based user interface. It includes many features that are only found on expensive commercial routers. A old computer with at least two network cards can used with pfSense.
+
+
+Class 13
+Amazon offers elastic compute cloud service (EC2) that provides virtual servers on their hardware. Amazon uses Xen hypervisor and Amazon AMI. It is a pay as you go service with broad selection of HW/SW.
