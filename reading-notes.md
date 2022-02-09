@@ -73,4 +73,7 @@ pfSense can turn and old computer into a router and firewall. It is easy to inst
 
 
 Class 13
+
 Amazon offers elastic compute cloud service (EC2) that provides virtual servers on their hardware. Amazon uses Xen hypervisor and Amazon AMI. It is a pay as you go service with broad selection of HW/SW.
+
+This is important as the cloud has many advantages and many companies are using them. The cloud does not really offer security and the companies using the cloud will still need to implement their own security measures. 
