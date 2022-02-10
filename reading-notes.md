@@ -77,3 +77,7 @@ Class 13
 Amazon offers elastic compute cloud service (EC2) that provides virtual servers on their hardware. Amazon uses Xen hypervisor and Amazon AMI. It is a pay as you go service with broad selection of HW/SW.
 
 This is important as the cloud has many advantages and many companies are using them. The cloud does not really offer security and the companies using the cloud will still need to implement their own security measures. 
+
+Class 14
+
+Malware will slow down the computer, create pop ups, and other problems. Remove it from the internet and boot in safe mode. Remove temporary files and run a malware scanner. Check web browser settings. If you can't remove the malware, backup your files and reinstall windows. Make sure virus scanner is running. 
